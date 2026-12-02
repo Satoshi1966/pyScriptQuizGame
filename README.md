@@ -1,4 +1,4 @@
-# Pythonチャレンジ — PyScript版
+# クイズ：Pythonチャレンジ — PyScript版
 
 Pythonの基礎知識を楽しく確認する、ブラウザで動作する3択クイズアプリケーションです。
 コンソール版のPythonクイズをPyScriptでWebアプリ化したもので、Python初学者の学習・復習や、HTMLとPythonの連携を学ぶ教材として利用できます。
